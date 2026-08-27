@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.venv/
+
+# Test/cache artifacts
+.pytest_cache/
+.mypy_cache/
+
+# Local runtime/cache data
+data/cache/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Environment/secrets
+.env
+.env.*
+!.env.example
+
+# Generated output
+# Keep the final CSV if you want to submit it.
+# data/output/
